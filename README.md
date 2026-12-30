@@ -2,7 +2,7 @@
 
 **wallmus** — нативный движок живых и аудиореактивных обоев для Windows 10/11 (x64) с музыкальным виджетом, режимом **Dynamic Island**, встроенным эквалайзером и поддержкой сцен формата Wallpaper Engine.
 
-> **Latest portable build:** [Download `wallmus-v0.2.3-portable.zip`](https://github.com/paldddddd/wallmus/releases/latest)
+> **Latest portable build:** [Download `wallmus-v0.2.4-portable.zip`](https://github.com/paldddddd/wallmus/releases/latest)
 
 ---
 
@@ -34,7 +34,7 @@
 
 ## Быстрый старт (Portable)
 
-1. Скачайте [`wallmus-v0.2.3-portable.zip`](https://github.com/paldddddd/wallmus/releases/latest) и при желании проверьте хэш по `SHA256SUMS.txt`.
+1. Скачайте [`wallmus-v0.2.4-portable.zip`](https://github.com/paldddddd/wallmus/releases/latest) и при желании проверьте хэш по `SHA256SUMS.txt`.
 2. Распакуйте архив в любую удобную папку.
 3. Запустите **`wallmus.exe`** — иконка появится в системном трее, настройки открываются кликом по иконке или через меню виджета.
 
@@ -48,8 +48,7 @@
 
 ## Проверка целостности
 
-``powershell
-Get-FileHash .\wallmus-v0.2.3-portable.zip -Algorithm SHA256
-``
-
+```powershell
+Get-FileHash .\wallmus-v0.2.4-portable.zip -Algorithm SHA256
+```
 Сравните полученное значение с файлом `SHA256SUMS.txt` из релиза.
